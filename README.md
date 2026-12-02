@@ -2,11 +2,7 @@
 
 Aplicación web para gestionar personajes de Star Wars (CRUD completo) con importación desde la API pública [SWAPI](https://swapi.py4e.com/documentation).
 
-## Información del Candidato
-
-Nombre: Abraham Gonzalez
-Email: gonzalezad06@gmail.com
-Teléfono: +34 642 12 61 07
+**Autor:** Abraham Gonzalez · [LinkedIn](https://www.linkedin.com/in/abraham-gonzalez-dev) · [GitHub](https://github.com/Clizco)
 
 ## Requisitos del Sistema
 
